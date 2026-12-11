@@ -312,6 +312,42 @@
     .nav-links{gap:0}
     .nav-links a{padding:6px 8px;font-size:.88rem;min-height:38px}
   }
+
+  /* ---------- Accordion / Dropdowns (jobs & certs) ---------- */
+  .cert-grid{align-items:start}
+  .acc-heading{margin:0 !important;font-size:inherit;line-height:inherit}
+  .acc-toggle{
+    width:100%;display:flex;align-items:flex-start;justify-content:space-between;gap:14px;
+    background:none;border:0;padding:0;margin:0;color:inherit;font:inherit;
+    text-align:start;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:10px;
+  }
+  .acc-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+  .acc-content{display:flex;flex-direction:column;align-items:flex-start;flex:1;min-width:0}
+  .job .acc-content .when{margin-bottom:8px}
+  .acc-title{font-family:"Cairo",sans-serif;font-weight:800;font-size:1.12rem;line-height:1.55;color:var(--ink)}
+  .acc-title .org{color:var(--gold-soft);font-weight:700}
+  .cert .acc-title{font-size:1.05rem;font-weight:700;margin-top:4px}
+  .cert .acc-content .issuer{margin-top:0}
+  .acc-arrow{
+    flex:0 0 auto;width:36px;height:36px;border-radius:50%;
+    border:1.5px solid rgba(201,162,75,.65);background:rgba(201,162,75,.12);color:var(--gold-soft);
+    display:inline-flex;align-items:center;justify-content:center;margin-top:2px;
+    transition:transform .4s var(--ease),background .3s,color .3s,border-color .3s;
+  }
+  .acc-arrow svg{width:18px;height:18px;display:block}
+  .acc-toggle:hover .acc-arrow{border-color:var(--gold);background:rgba(201,162,75,.24)}
+  .acc-toggle[aria-expanded="true"] .acc-arrow{transform:rotate(180deg);background:var(--gold);color:#231a04;border-color:var(--gold)}
+  .acc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .48s var(--ease)}
+  .acc-panel.is-open{grid-template-rows:1fr}
+  .acc-panel-inner{overflow:hidden;min-height:0;opacity:0;transition:opacity .3s ease}
+  .acc-panel.is-open .acc-panel-inner{opacity:1}
+  .job .acc-panel-inner > p:first-child,.job .acc-panel-inner > ul:first-child{margin-top:10px}
+  .cert .acc-panel-inner p{margin:10px 0 0;color:var(--ink-soft);font-size:.93rem}
+  .acc-card{height:auto}
+  @media (prefers-reduced-motion: reduce){
+    .acc-panel{transition:none}
+    .acc-arrow{transition:none}
+  }
 </style>
 </head>
 <body>
@@ -340,7 +376,7 @@
       <div class="hero-rule" aria-hidden="true"></div>
       <h1>هيثم محمد</h1>
       <p class="role">قائد رياضي ومدرب كاراتيه — حزام أسود 5 دان</p>
-      <p class="lead">قائد رياضي ومدرب كاراتيه بخبرة تتجاوز عشرين عامًا في مصر والسعودية. بنيت أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية، وأواصل تطويري المهني عبر شهادات دولية حديثة من WADA وFIFA. أشرف اليوم على 12 لعبة رياضية وأبني منظومات متكاملة تصنع الأبطال وترتقي بالأداء عبر أنظمة تقييم ومؤشرات واضحة وشراكات استراتيجية متوافقة مع رؤية السعودية 2030.</p>
+      <p class="lead">قائد رياضي ومدرب كاراتيه بخبرة تتجاوز عشرين عامًا في مصر والسعودية. بنيت أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية، وأواصل تطويري المهني عبر شهادات دولية حديثة من FIFA وIOC وWADA تشمل الحوكمة وإعداد التقارير وإدارة الفعاليات الرياضية وتراخيص الأندية ومكافحة المنشطات. أشرف اليوم على 12 لعبة رياضية وأبني منظومات متكاملة تصنع الأبطال وترتقي بالأداء عبر أنظمة تقييم ومؤشرات واضحة وشراكات استراتيجية متوافقة مع رؤية السعودية 2030.</p>
       <ul class="hero-tags">
         <li>إدارة رياضية — IOC</li>
         <li>دبلوم إدارة منشآت رياضية — INSEP PRO</li>
@@ -383,7 +419,7 @@
         <p>أجمع بين الخبرة الفنية العميقة — <strong>حزام أسود 5 دان</strong> ومدير فني للكاراتيه وحكم دولي وقاري — والإدارة الاحترافية المعتمدة من <strong>اللجنة الأولمبية الدولية (IOC)</strong> والمعهد الوطني الفرنسي للرياضة <strong>(INSEP)</strong>.</p>
         <p>إلى جانب مسيرتي الرياضية أمتلك خبرة إدارية إضافية في <strong>إدارة التسويق</strong> و<strong>الأمانة العامة</strong> اكتسبتها من العمل في القطاع التجاري والعمل النقابي المؤسسي في مصر.</p>
         <p>سجّلي العملي يشمل <strong>بناء أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية</strong>، وقيادة فريق نادي الأغر إلى <strong>12 ميدالية والصعود إلى الدوري الممتاز</strong>، وتأهيل <strong>81.8%</strong> من لاعبات الكاراتيه إلى الدوري الممتاز.</p>
-        <p>أعمل حاليًا على بناء منظومة رياضية متكاملة متوافقة مع <strong>رؤية السعودية 2030</strong>: أكاديميات تصنع الأبطال، وأنظمة تقييم أداء، وتميّز تشغيلي، وشراكات استراتيجية ترفع النادي على مستوى المملكة. وأواصل تطويري المهني عبر شهادات دولية حديثة من WADA وFIFA.</p>
+        <p>أعمل حاليًا على بناء منظومة رياضية متكاملة متوافقة مع <strong>رؤية السعودية 2030</strong>: أكاديميات تصنع الأبطال، وأنظمة تقييم أداء، وتميّز تشغيلي، وشراكات استراتيجية ترفع النادي على مستوى المملكة. وأواصل تطويري المهني عبر شهادات دولية حديثة من FIFA وIOC وWADA تشمل الحوكمة وإعداد التقارير وإدارة الفعاليات الرياضية وتراخيص الأندية ومكافحة المنشطات.</p>
       </div>
       <div class="card reveal">
         <h3>بطاقة سريعة</h3>
@@ -407,15 +443,16 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>الخبرات المهنية</h2>
-      <p>مسيرة تمتد من بساط الكاراتيه إلى إدارة منظومة ألعاب متكاملة.</p>
+      <p>مسيرة تمتد من بساط الكاراتيه إلى إدارة منظومة ألعاب متكاملة. اضغط على أي خبرة لفتح شرحها تحتها، واضغط مرة أخرى لإغلاقه.</p>
     </div>
     <div class="timeline">
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">أبريل 2026 — الآن</span>
-          <h3>إداري الألعاب المختلفة <span class="org">— نادي رياض الخبراء</span></h3>
-          <p>الإشراف الكامل على 12 لعبة رياضية بالنادي في رياض الخبراء بمنطقة القصيم: التخطيط الفني والإداري، إدارة البطولات والوفود، أنظمة تقييم الأداء، وبناء الأكاديميات، بما يوافق مستهدفات رؤية السعودية 2030.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="true" aria-controls="job-panel-1" id="job-btn-1"><span class="acc-content"><span class="when">أبريل 2026 — الآن</span><span class="acc-title">إداري الألعاب المختلفة <span class="org">— نادي رياض الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel is-open" id="job-panel-1" role="region" aria-labelledby="job-btn-1" aria-hidden="false">
+            <div class="acc-panel-inner">
+              <p>الإشراف الكامل على 12 لعبة رياضية بالنادي في رياض الخبراء بمنطقة القصيم: التخطيط الفني والإداري، إدارة البطولات والوفود، أنظمة تقييم الأداء، وبناء الأكاديميات، بما يوافق مستهدفات رؤية السعودية 2030.</p>
           <ul class="sports-chips" aria-label="الألعاب المشرف عليها">
             <li style="--i:0"><b>01</b> كاراتيه</li>
             <li style="--i:1"><b>02</b> جودو</li>
@@ -430,125 +467,166 @@
             <li style="--i:10"><b>11</b> ملاكمة</li>
             <li style="--i:11"><b>12</b> ريشة طائرة</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">قبل المنصب الحالي</span>
-          <h3>مدير الألعاب المختلفة <span class="org">— نادي الخبراء</span></h3>
-          <p>إدارة الألعاب المختلفة بالنادي، ومهام العمليات الرياضية والتنسيق مع الاتحادات والجهات الرسمية.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-2" id="job-btn-2"><span class="acc-content"><span class="when">قبل المنصب الحالي</span><span class="acc-title">مدير الألعاب المختلفة <span class="org">— نادي الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-2" role="region" aria-labelledby="job-btn-2" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>إدارة الألعاب المختلفة بالنادي، ومهام العمليات الرياضية والتنسيق مع الاتحادات والجهات الرسمية.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">المنطقة الغربية — السعودية</span>
-          <h3>مدير فني للكاراتيه <span class="org">— نادي الأغر</span></h3>
-          <ul>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-3" id="job-btn-3"><span class="acc-content"><span class="when">المنطقة الغربية — السعودية</span><span class="acc-title">مدير فني للكاراتيه <span class="org">— نادي الأغر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-3" role="region" aria-labelledby="job-btn-3" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <ul>
             <li>قيادة الفريق إلى <strong>12 ميدالية</strong> و<strong>الصعود إلى الدوري الممتاز</strong>.</li>
             <li>صفقات إعارة استراتيجية دون أي تكلفة مالية حقّقت بطولات على مستوى المناطق.</li>
             <li>مراكز متقدمة في نهائيات النخبة، وبناء قاعدة لاعبين من الأكاديمية إلى الفريق الأول.</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2023 — 2024</span>
-          <h3>مدير فني كاراتيه <span class="org">— أكاديميات كاراتيه النادي الأهلي بالمنيا — مصر</span></h3>
-          <p>الإدارة الفنية لأكاديميات كاراتيه النادي الأهلي بالمنيا وبناء مسارات تطوير اللاعبين من القاعدة إلى المنافسات.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-4" id="job-btn-4"><span class="acc-content"><span class="when">2023 — 2024</span><span class="acc-title">مدير فني كاراتيه <span class="org">— أكاديميات كاراتيه النادي الأهلي بالمنيا — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-4" role="region" aria-labelledby="job-btn-4" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>الإدارة الفنية لأكاديميات كاراتيه النادي الأهلي بالمنيا وبناء مسارات تطوير اللاعبين من القاعدة إلى المنافسات.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2023 — 2024</span>
-          <h3>مدرب كاراتيه لفريق الشباب <span class="org">— نادي السكة الحديد بالمنيا — مصر</span></h3>
-          <p>تدريب فريق الشباب للكاراتيه بنادي السكة الحديد بالمنيا وإعداد اللاعبين للمنافسات الرسمية.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-5" id="job-btn-5"><span class="acc-content"><span class="when">2023 — 2024</span><span class="acc-title">مدرب كاراتيه لفريق الشباب <span class="org">— نادي السكة الحديد بالمنيا — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-5" role="region" aria-labelledby="job-btn-5" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>تدريب فريق الشباب للكاراتيه بنادي السكة الحديد بالمنيا وإعداد اللاعبين للمنافسات الرسمية.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2021 — 2023</span>
-          <h3>مدير فني كاراتيه <span class="org">— نادي الترام الرياضي بالإسكندرية — مصر</span></h3>
-          <ul>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-6" id="job-btn-6"><span class="acc-content"><span class="when">2021 — 2023</span><span class="acc-title">مدير فني كاراتيه <span class="org">— نادي الترام الرياضي بالإسكندرية — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-6" role="region" aria-labelledby="job-btn-6" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <ul>
             <li>مدرب مشروع مواهب الكاراتيه بمنطقة الإسكندرية عام 2022.</li>
             <li>المركز الثاني على مستوى الجمهورية في الكاتا الجماعي بنين عام 2022.</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">أبريل 2017 — أبريل 2021</span>
-          <h3>مدير إدارة التسويق <span class="org">— شركة اليسر للاستيراد والتصدير والتوكيلات التجارية بالإسكندرية — مصر</span></h3>
-          <p>إدارة أنشطة التسويق وتنسيق العمليات بين الإدارات وتنفيذ الحملات بمهارات قابلة للتطبيق في التسويق الرياضي والشراكات والتواصل مع أصحاب المصلحة.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-7" id="job-btn-7"><span class="acc-content"><span class="when">أبريل 2017 — أبريل 2021</span><span class="acc-title">مدير إدارة التسويق <span class="org">— شركة اليسر للاستيراد والتصدير والتوكيلات التجارية بالإسكندرية — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-7" role="region" aria-labelledby="job-btn-7" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>إدارة أنشطة التسويق وتنسيق العمليات بين الإدارات وتنفيذ الحملات بمهارات قابلة للتطبيق في التسويق الرياضي والشراكات والتواصل مع أصحاب المصلحة.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">يناير 2015 — يناير 2020</span>
-          <h3>سكرتير عام <span class="org">— نقابة مستشاري التحكيم الدولي وخبراء الملكية الفكرية بالإسكندرية — مصر</span></h3>
-          <p>إدارة أعمال الأمانة العامة وتنسيق الاجتماعات والمراسلات وشؤون الأعضاء بمهارات حوكمة وإدارة أصحاب مصلحة قابلة للتطبيق في الإدارة الرياضية.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-8" id="job-btn-8"><span class="acc-content"><span class="when">يناير 2015 — يناير 2020</span><span class="acc-title">سكرتير عام <span class="org">— نقابة مستشاري التحكيم الدولي وخبراء الملكية الفكرية بالإسكندرية — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-8" role="region" aria-labelledby="job-btn-8" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>إدارة أعمال الأمانة العامة وتنسيق الاجتماعات والمراسلات وشؤون الأعضاء بمهارات حوكمة وإدارة أصحاب مصلحة قابلة للتطبيق في الإدارة الرياضية.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2009 — 2011</span>
-          <h3>مدير فني كاراتيه <span class="org">— نادي الشباب بالمنيا — مصر</span></h3>
-          <ul>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-9" id="job-btn-9"><span class="acc-content"><span class="when">2009 — 2011</span><span class="acc-title">مدير فني كاراتيه <span class="org">— نادي الشباب بالمنيا — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-9" role="region" aria-labelledby="job-btn-9" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <ul>
             <li>المركز الأول في الترتيب العام لنادي الشباب بمنطقة المنيا.</li>
             <li>مدرب منتخب منطقة المنيا تحت 12 سنة عام 2011.</li>
             <li>المركز الثاني على مستوى الجمهورية كوميتيه بنين تحت 14 سنة عام 2009.</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2008 — 2009</span>
-          <h3>معلم تربية بدنية <span class="org">— مدارس علوم الرياض الأهلية بالرياض — السعودية</span></h3>
-          <p>تدريس التربية البدنية بمدارس علوم الرياض الأهلية بالرياض.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-10" id="job-btn-10"><span class="acc-content"><span class="when">2008 — 2009</span><span class="acc-title">معلم تربية بدنية <span class="org">— مدارس علوم الرياض الأهلية بالرياض — السعودية</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-10" role="region" aria-labelledby="job-btn-10" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>تدريس التربية البدنية بمدارس علوم الرياض الأهلية بالرياض.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2007 — 2008</span>
-          <h3>مدرب كاراتيه <span class="org">— مدارس الرقي الأهلية بالرياض — السعودية</span></h3>
-          <p>تدريب الكاراتيه بمدارس الرقي الأهلية بالرياض وبناء قاعدة اللاعبين بالمدرسة.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-11" id="job-btn-11"><span class="acc-content"><span class="when">2007 — 2008</span><span class="acc-title">مدرب كاراتيه <span class="org">— مدارس الرقي الأهلية بالرياض — السعودية</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-11" role="region" aria-labelledby="job-btn-11" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>تدريب الكاراتيه بمدارس الرقي الأهلية بالرياض وبناء قاعدة اللاعبين بالمدرسة.</p>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2005 — 2007</span>
-          <h3>مدرب كاراتيه <span class="org">— المدرسة الرياضية العسكرية بالمنيا — مصر</span></h3>
-          <ul>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-12" id="job-btn-12"><span class="acc-content"><span class="when">2005 — 2007</span><span class="acc-title">مدرب كاراتيه <span class="org">— المدرسة الرياضية العسكرية بالمنيا — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-12" role="region" aria-labelledby="job-btn-12" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <ul>
             <li>المركز الثاني على مستوى الجمهورية كوميتيه بنين تحت 16 سنة مع منتخب مصر عام 2006.</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">2003 — 2005</span>
-          <h3>مدرب عام لفريق الكاراتيه <span class="org">— نادي الإنتاج الحربي بالقاهرة — مصر</span></h3>
-          <ul>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-13" id="job-btn-13"><span class="acc-content"><span class="when">2003 — 2005</span><span class="acc-title">مدرب عام لفريق الكاراتيه <span class="org">— نادي الإنتاج الحربي بالقاهرة — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-13" role="region" aria-labelledby="job-btn-13" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <ul>
             <li>المركز الثالث في الترتيب العام للكاتا الجماعي بنين عام 2006.</li>
           </ul>
+            </div>
+          </div>
         </div>
       </article>
 
       <article class="job reveal">
-        <div class="card">
-          <span class="when">البدايات</span>
-          <h3>بداية المسيرة <span class="org">— على بساط الكاراتيه</span></h3>
-          <p>انطلاق المسيرة الرياضية لاعبًا في الكاراتيه، وهي القاعدة الفنية التي بُنيت عليها لاحقًا الخبرة التدريبية والتحكيمية والإدارية.</p>
+        <div class="card acc-card">
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-14" id="job-btn-14"><span class="acc-content"><span class="when">البدايات</span><span class="acc-title">بداية المسيرة <span class="org">— على بساط الكاراتيه</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <div class="acc-panel" id="job-panel-14" role="region" aria-labelledby="job-btn-14" aria-hidden="true">
+            <div class="acc-panel-inner">
+              <p>انطلاق المسيرة الرياضية لاعبًا في الكاراتيه، وهي القاعدة الفنية التي بُنيت عليها لاحقًا الخبرة التدريبية والتحكيمية والإدارية.</p>
+            </div>
+          </div>
         </div>
       </article>
 
@@ -593,7 +671,7 @@
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>الشهادات والاعتمادات</h2>
-      <p>اعتمادات دولية في الإدارة الرياضية والتحكيم، وشهادات تخصصية حديثة. استخدم أزرار التصفية للتصفح حسب المجال.</p>
+      <p>اعتمادات دولية في الإدارة الرياضية والتحكيم، وشهادات تخصصية حديثة. استخدم أزرار التصفية للتصفح حسب المجال، واضغط على أي شهادة لفتح شرحها تحتها وإغلاقه.</p>
     </div>
     <div class="filters reveal" role="group" aria-label="تصفية الشهادات">
       <button type="button" data-filter="all" aria-pressed="true">الكل</button>
@@ -602,120 +680,155 @@
       <button type="button" data-filter="spec" aria-pressed="false">تخصصية 2026</button>
     </div>
     <div class="cert-grid" id="certGrid">
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">WADA — ADEL · 2026</div>
-        <h3>برنامج تعليم مدربي الأداء العالي</h3>
-        <p>WADA ADEL High Performance Coaches Education Program — برنامج الوكالة العالمية لمكافحة المنشطات عبر منصة ADEL لتعليم مدربي الأداء العالي، أُنجز عام 2026.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-1" id="cert-btn-1"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">الحوكمة وإعداد التقارير</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-1" role="region" aria-labelledby="cert-btn-1" aria-hidden="true">
+          <div class="acc-panel-inner"><p>FIFA Governance &amp; Reporting — برنامج الاتحاد الدولي لكرة القدم في الحوكمة وإعداد التقارير للمنظمات الرياضية، أُنجز عام 2026.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</div>
-        <h3>إدارة تراخيص الأندية</h3>
-        <p>FIFA Club Licensing Management — برنامج الاتحاد الدولي لكرة القدم في إدارة نظام تراخيص الأندية، أُنجز عام 2026.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-2" id="cert-btn-2"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-2" role="region" aria-labelledby="cert-btn-2" aria-hidden="true">
+          <div class="acc-panel-inner"><p>IOC Sport Event Management — برنامج اللجنة الأولمبية الدولية في إدارة وتنظيم الفعاليات الرياضية، أُنجز عام 2026.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">اللجنة الأولمبية الدولية — IOC</div>
-        <h3>الإدارة الرياضية الاحترافية</h3>
-        <p>Professional Sport Management — اعتماد دولي في إدارة المنظمات والبرامج الرياضية.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-3" id="cert-btn-3"><span class="acc-content"><span class="issuer">WADA — ADEL · 2026</span><span class="acc-title">برنامج تعليم مدربي الأداء العالي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-3" role="region" aria-labelledby="cert-btn-3" aria-hidden="true">
+          <div class="acc-panel-inner"><p>WADA ADEL High Performance Coaches Education Program — برنامج الوكالة العالمية لمكافحة المنشطات عبر منصة ADEL لتعليم مدربي الأداء العالي، أُنجز عام 2026.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</div>
-        <h3>الطب الرياضي: فهم إصابات الرياضيين</h3>
-        <p>Sports Medicine: Understanding Sports Injuries — أسس الوقاية والتعامل مع الإصابات الرياضية.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-4" id="cert-btn-4"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">إدارة تراخيص الأندية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-4" role="region" aria-labelledby="cert-btn-4" aria-hidden="true">
+          <div class="acc-panel-inner"><p>FIFA Club Licensing Management — برنامج الاتحاد الدولي لكرة القدم في إدارة نظام تراخيص الأندية، أُنجز عام 2026.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">INSEP PRO · يناير 2022 — فبراير 2023</div>
-        <h3>دبلومة إدارة المؤسسات والمنشآت الرياضية</h3>
-        <p>Diploma in Sports Institutions and Facilities Management — 300H من INSEP PRO.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-5" id="cert-btn-5"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC</span><span class="acc-title">الإدارة الرياضية الاحترافية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-5" role="region" aria-labelledby="cert-btn-5" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Professional Sport Management — اعتماد دولي في إدارة المنظمات والبرامج الرياضية.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="ref">
-        <div class="issuer">WUKF — الاتحاد العالمي للكاراتيه</div>
-        <h3>حكم قاري أفرو-آسيوي — فئة A</h3>
-        <p>Continental Afro-Asia Referee A — أعلى فئات التحكيم القاري في الكاراتيه.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-6" id="cert-btn-6"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">الطب الرياضي: فهم إصابات الرياضيين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-6" role="region" aria-labelledby="cert-btn-6" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Medicine: Understanding Sports Injuries — أسس الوقاية والتعامل مع الإصابات الرياضية.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="ref">
-        <div class="issuer">تحكيم دولي — 2016</div>
-        <h3>حكم دولي — كأس أوروبا</h3>
-        <p>مشاركة تحكيمية دولية في كأس أوروبا للكاراتيه، رومانيا 2016.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-7" id="cert-btn-7"><span class="acc-content"><span class="issuer">INSEP PRO · يناير 2022 — فبراير 2023</span><span class="acc-title">دبلومة إدارة المؤسسات والمنشآت الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-7" role="region" aria-labelledby="cert-btn-7" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Diploma in Sports Institutions and Facilities Management — 300H من INSEP PRO.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="ref">
-        <div class="issuer">تحكيم دولي — 2022</div>
-        <h3>حكم دولي — البطولة الأفرو-آسيوية</h3>
-        <p>مشاركة تحكيمية دولية في البطولة الأفرو-آسيوية للكاراتيه، الجزائر 2022.</p>
+      <article class="cert reveal acc-card" data-cat="ref">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-8" id="cert-btn-8"><span class="acc-content"><span class="issuer">WUKF — الاتحاد العالمي للكاراتيه</span><span class="acc-title">حكم قاري أفرو-آسيوي — فئة A</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-8" role="region" aria-labelledby="cert-btn-8" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Continental Afro-Asia Referee A — أعلى فئات التحكيم القاري في الكاراتيه.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">شهادة تخصصية — يونيو 2026</div>
-        <h3>إدارة الفعاليات الرياضية</h3>
-        <p>Sports Event Management — تخطيط وتنفيذ الفعاليات والبطولات الرياضية.</p>
+      <article class="cert reveal acc-card" data-cat="ref">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-9" id="cert-btn-9"><span class="acc-content"><span class="issuer">تحكيم دولي — 2016</span><span class="acc-title">حكم دولي — كأس أوروبا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-9" role="region" aria-labelledby="cert-btn-9" aria-hidden="true">
+          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في كأس أوروبا للكاراتيه، رومانيا 2016.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">شهادة تخصصية — مايو 2026</div>
-        <h3>التسويق الرياضي</h3>
-        <p>Sports Marketing — بناء العلامة الرياضية وتسويق الأندية والفعاليات.</p>
+      <article class="cert reveal acc-card" data-cat="ref">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-10" id="cert-btn-10"><span class="acc-content"><span class="issuer">تحكيم دولي — 2022</span><span class="acc-title">حكم دولي — البطولة الأفرو-آسيوية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-10" role="region" aria-labelledby="cert-btn-10" aria-hidden="true">
+          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في البطولة الأفرو-آسيوية للكاراتيه، الجزائر 2022.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">معهد إعداد القادة — وزارة الرياضة</div>
-        <h3>السياحة الرياضية</h3>
-        <p>برنامج السياحة الرياضية — أبريل 2026، ضمن برامج معهد إعداد القادة بوزارة الرياضة.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-11" id="cert-btn-11"><span class="acc-content"><span class="issuer">شهادة تخصصية — يونيو 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-11" role="region" aria-labelledby="cert-btn-11" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Event Management — تخطيط وتنفيذ الفعاليات والبطولات الرياضية.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">Google · 2021</div>
-        <h3>أساسيات التسويق الرقمي</h3>
-        <p>Fundamentals of Digital Marketing من Google.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-12" id="cert-btn-12"><span class="acc-content"><span class="issuer">شهادة تخصصية — مايو 2026</span><span class="acc-title">التسويق الرياضي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-12" role="region" aria-labelledby="cert-btn-12" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Marketing — بناء العلامة الرياضية وتسويق الأندية والفعاليات.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الاتحاد المصري للكاراتيه · 2024</div>
-        <h3>دورة المدربين</h3>
-        <p>دورة المدربين من الاتحاد المصري للكاراتيه — 2024.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-13" id="cert-btn-13"><span class="acc-content"><span class="issuer">معهد إعداد القادة — وزارة الرياضة</span><span class="acc-title">السياحة الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-13" role="region" aria-labelledby="cert-btn-13" aria-hidden="true">
+          <div class="acc-panel-inner"><p>برنامج السياحة الرياضية — أبريل 2026، ضمن برامج معهد إعداد القادة بوزارة الرياضة.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</div>
-        <h3>دورة علم التدريب</h3>
-        <p>دورة علم التدريب من اللجنة الأولمبية الدولية IOC — 2020.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-14" id="cert-btn-14"><span class="acc-content"><span class="issuer">Google · 2021</span><span class="acc-title">أساسيات التسويق الرقمي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-14" role="region" aria-labelledby="cert-btn-14" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Fundamentals of Digital Marketing من Google.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الاتحاد المصري للكاراتيه · 2010</div>
-        <h3>دورة المدربين — تقدير ممتاز</h3>
-        <p>دورة المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2010.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-15" id="cert-btn-15"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2024</span><span class="acc-title">دورة المدربين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-15" role="region" aria-labelledby="cert-btn-15" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة المدربين من الاتحاد المصري للكاراتيه — 2024.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الاتحاد المصري للكاراتيه · 2007</div>
-        <h3>دورة المدربين المحليين — تقدير جيد جدا</h3>
-        <p>دورة المدربين المحليين بتقدير جيد جدا من الاتحاد المصري للكاراتيه — 2007.</p>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-16" id="cert-btn-16"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">دورة علم التدريب</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-16" role="region" aria-labelledby="cert-btn-16" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة علم التدريب من اللجنة الأولمبية الدولية IOC — 2020.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الجمعية العربية للعلوم البيولوجية · 2005</div>
-        <h3>دورة الإصابات الميدانية والطب الرياضي — تقدير ممتاز</h3>
-        <p>دورة الإصابات الميدانية والطب الرياضي بتقدير ممتاز من الجمعية العربية للعلوم البيولوجية — 2005.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-17" id="cert-btn-17"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2010</span><span class="acc-title">دورة المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-17" role="region" aria-labelledby="cert-btn-17" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2010.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">مركز إعداد القادة · 2004</div>
-        <h3>الدورة التدريبية لمدربي الكاراتيه</h3>
-        <p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2004.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-18" id="cert-btn-18"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2007</span><span class="acc-title">دورة المدربين المحليين — تقدير جيد جدا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-18" role="region" aria-labelledby="cert-btn-18" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة المدربين المحليين بتقدير جيد جدا من الاتحاد المصري للكاراتيه — 2007.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الاتحاد المصري للكاراتيه · 2001</div>
-        <h3>دورة صقل المدربين — تقدير ممتاز</h3>
-        <p>دورة صقل المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2001.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-19" id="cert-btn-19"><span class="acc-content"><span class="issuer">الجمعية العربية للعلوم البيولوجية · 2005</span><span class="acc-title">دورة الإصابات الميدانية والطب الرياضي — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-19" role="region" aria-labelledby="cert-btn-19" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة الإصابات الميدانية والطب الرياضي بتقدير ممتاز من الجمعية العربية للعلوم البيولوجية — 2005.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">مركز إعداد القادة · 2001</div>
-        <h3>الدورة التدريبية لمدربي الكاراتيه</h3>
-        <p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2001.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-20" id="cert-btn-20"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2004</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-20" role="region" aria-labelledby="cert-btn-20" aria-hidden="true">
+          <div class="acc-panel-inner"><p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2004.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">الاتحاد المصري للكاراتيه · 2000</div>
-        <h3>دورة المدربين المحليين — تقدير ممتاز</h3>
-        <p>دورة المدربين المحليين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2000.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-21" id="cert-btn-21"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2001</span><span class="acc-title">دورة صقل المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-21" role="region" aria-labelledby="cert-btn-21" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة صقل المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2001.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="spec">
-        <div class="issuer">شهادات تخصصية — 2026</div>
-        <h3>+7 شهادات في القيادة والتسويق والابتكار</h3>
-        <p>أكثر من سبع شهادات تخصصية في القيادة الرياضية والتسويق والابتكار خلال عام 2026.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-22" id="cert-btn-22"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2001</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-22" role="region" aria-labelledby="cert-btn-22" aria-hidden="true">
+          <div class="acc-panel-inner"><p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2001.</p></div>
+        </div>
       </article>
-      <article class="cert reveal" data-cat="mgmt">
-        <div class="issuer">وحدات تخصصية</div>
-        <h3>النماذج اللغوية وبناء الهوية المهنية</h3>
-        <p>وحدات متخصصة في استخدام النماذج اللغوية الكبيرة (LLMs) وبناء الهوية المهنية الرقمية.</p>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-23" id="cert-btn-23"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2000</span><span class="acc-title">دورة المدربين المحليين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-23" role="region" aria-labelledby="cert-btn-23" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة المدربين المحليين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2000.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card" data-cat="spec">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-24" id="cert-btn-24"><span class="acc-content"><span class="issuer">شهادات تخصصية — 2026</span><span class="acc-title">+7 شهادات في القيادة والتسويق والابتكار</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-24" role="region" aria-labelledby="cert-btn-24" aria-hidden="true">
+          <div class="acc-panel-inner"><p>أكثر من سبع شهادات تخصصية في القيادة الرياضية والتسويق والابتكار خلال عام 2026.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card" data-cat="mgmt">
+        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-25" id="cert-btn-25"><span class="acc-content"><span class="issuer">وحدات تخصصية</span><span class="acc-title">النماذج اللغوية وبناء الهوية المهنية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+        <div class="acc-panel" id="cert-panel-25" role="region" aria-labelledby="cert-btn-25" aria-hidden="true">
+          <div class="acc-panel-inner"><p>وحدات متخصصة في استخدام النماذج اللغوية الكبيرة (LLMs) وبناء الهوية المهنية الرقمية.</p></div>
+        </div>
       </article>
     </div>
   </div>
@@ -920,6 +1033,19 @@
           c.classList.add("pop", "in");
         } else if (show) c.classList.add("in");
       });
+    });
+  });
+
+  /* ---- Accordion dropdowns: jobs & certificates ---- */
+  document.querySelectorAll(".acc-toggle").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var isOpen = btn.getAttribute("aria-expanded") === "true";
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      btn.setAttribute("aria-expanded", String(!isOpen));
+      if (panel){
+        panel.classList.toggle("is-open", !isOpen);
+        panel.setAttribute("aria-hidden", String(isOpen));
+      }
     });
   });
 })();
