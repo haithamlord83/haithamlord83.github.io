@@ -313,6 +313,21 @@
     .nav-links a{padding:6px 8px;font-size:.88rem;min-height:38px}
   }
 
+  /* ---------- Certificate categories ---------- */
+  .cert-cat{margin-bottom:40px}
+  .cert-cat:last-child{margin-bottom:0}
+  .cert-cat-head{
+    display:flex;align-items:center;gap:10px;
+    font-size:clamp(1.2rem,3.5vw,1.45rem);font-weight:800;color:var(--ink);
+    margin:0 0 18px;padding-bottom:12px;border-bottom:2px solid rgba(201,162,75,.4);
+  }
+  .cert-cat-num{
+    font-family:"Cairo",sans-serif;font-weight:900;color:#231a04;background:var(--gold);
+    min-width:38px;height:38px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;
+    font-size:1.1rem;line-height:1;padding:0 8px;
+  }
+  .cert-cat-dash{color:var(--gold);font-weight:800}
+
   /* ---------- Accordion / Dropdowns (jobs & certs) ---------- */
   .cert-grid{align-items:start}
   .acc-heading{margin:0 !important;font-size:inherit;line-height:inherit}
@@ -666,170 +681,188 @@
   </div>
 </section>
 
-<!-- ================= الشهادات ================= -->
+<!-- ================= الشهادات والدورات المهنية ================= -->
 <section id="certs" style="padding-top:0">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>الشهادات والاعتمادات</h2>
-      <p>اعتمادات دولية في الإدارة الرياضية والتحكيم، وشهادات تخصصية حديثة. استخدم أزرار التصفية للتصفح حسب المجال، واضغط على أي شهادة لفتح شرحها تحتها وإغلاقه.</p>
+      <h2>الشهادات والدورات المهنية</h2>
+      <p>منظومة الاعتمادات والدورات مرتبة في أربع فئات تخصصية. اضغط على أي شهادة لفتح شرحها تحتها، واضغط مرة أخرى لإغلاقه.</p>
     </div>
-    <div class="filters reveal" role="group" aria-label="تصفية الشهادات">
-      <button type="button" data-filter="all" aria-pressed="true">الكل</button>
-      <button type="button" data-filter="mgmt" aria-pressed="false">إدارة رياضية</button>
-      <button type="button" data-filter="ref" aria-pressed="false">تحكيم</button>
-      <button type="button" data-filter="spec" aria-pressed="false">تخصصية 2026</button>
-    </div>
-    <div class="cert-grid" id="certGrid">
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-1" id="cert-btn-1"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">الحوكمة وإعداد التقارير</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+    <div class="cert-cat reveal">
+      <h3 class="cert-cat-head"><span class="cert-cat-num">1</span><span class="cert-cat-dash" aria-hidden="true">—</span><span>الإدارة الرياضية والحوكمة</span></h3>
+      <div class="cert-grid">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-1" id="cert-btn-1"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">الحوكمة وإعداد التقارير</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-1" role="region" aria-labelledby="cert-btn-1" aria-hidden="true">
           <div class="acc-panel-inner"><p>FIFA Governance &amp; Reporting — برنامج الاتحاد الدولي لكرة القدم في الحوكمة وإعداد التقارير للمنظمات الرياضية، أُنجز عام 2026.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-2" id="cert-btn-2"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-2" id="cert-btn-2"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-2" role="region" aria-labelledby="cert-btn-2" aria-hidden="true">
           <div class="acc-panel-inner"><p>IOC Sport Event Management — برنامج اللجنة الأولمبية الدولية في إدارة وتنظيم الفعاليات الرياضية، أُنجز عام 2026.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-3" id="cert-btn-3"><span class="acc-content"><span class="issuer">WADA — ADEL · 2026</span><span class="acc-title">برنامج تعليم مدربي الأداء العالي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-3" id="cert-btn-3"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">إدارة تراخيص الأندية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-3" role="region" aria-labelledby="cert-btn-3" aria-hidden="true">
-          <div class="acc-panel-inner"><p>WADA ADEL High Performance Coaches Education Program — برنامج الوكالة العالمية لمكافحة المنشطات عبر منصة ADEL لتعليم مدربي الأداء العالي، أُنجز عام 2026.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-4" id="cert-btn-4"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">إدارة تراخيص الأندية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-4" role="region" aria-labelledby="cert-btn-4" aria-hidden="true">
           <div class="acc-panel-inner"><p>FIFA Club Licensing Management — برنامج الاتحاد الدولي لكرة القدم في إدارة نظام تراخيص الأندية، أُنجز عام 2026.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-5" id="cert-btn-5"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC</span><span class="acc-title">الإدارة الرياضية الاحترافية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-4" id="cert-btn-4"><span class="acc-content"><span class="issuer">شهادة تخصصية — يونيو 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-4" role="region" aria-labelledby="cert-btn-4" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Event Management — تخطيط وتنفيذ الفعاليات والبطولات الرياضية.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-5" id="cert-btn-5"><span class="acc-content"><span class="issuer">شهادات تخصصية — 2026</span><span class="acc-title">+7 شهادات في القيادة والتسويق والابتكار</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-5" role="region" aria-labelledby="cert-btn-5" aria-hidden="true">
-          <div class="acc-panel-inner"><p>Professional Sport Management — اعتماد دولي في إدارة المنظمات والبرامج الرياضية.</p></div>
+          <div class="acc-panel-inner"><p>أكثر من سبع شهادات تخصصية في القيادة الرياضية والتسويق والابتكار خلال عام 2026.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-6" id="cert-btn-6"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">الطب الرياضي: فهم إصابات الرياضيين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-6" id="cert-btn-6"><span class="acc-content"><span class="issuer">معهد إعداد القادة — وزارة الرياضة</span><span class="acc-title">السياحة الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-6" role="region" aria-labelledby="cert-btn-6" aria-hidden="true">
-          <div class="acc-panel-inner"><p>Sports Medicine: Understanding Sports Injuries — أسس الوقاية والتعامل مع الإصابات الرياضية.</p></div>
+          <div class="acc-panel-inner"><p>برنامج السياحة الرياضية — أبريل 2026، ضمن برامج معهد إعداد القادة بوزارة الرياضة.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-7" id="cert-btn-7"><span class="acc-content"><span class="issuer">INSEP PRO · يناير 2022 — فبراير 2023</span><span class="acc-title">دبلومة إدارة المؤسسات والمنشآت الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-7" id="cert-btn-7"><span class="acc-content"><span class="issuer">INSEP PRO · يناير 2022 — فبراير 2023</span><span class="acc-title">دبلومة إدارة المؤسسات والمنشآت الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-7" role="region" aria-labelledby="cert-btn-7" aria-hidden="true">
           <div class="acc-panel-inner"><p>Diploma in Sports Institutions and Facilities Management — 300H من INSEP PRO.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="ref">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-8" id="cert-btn-8"><span class="acc-content"><span class="issuer">WUKF — الاتحاد العالمي للكاراتيه</span><span class="acc-title">حكم قاري أفرو-آسيوي — فئة A</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-8" id="cert-btn-8"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC</span><span class="acc-title">الإدارة الرياضية الاحترافية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-8" role="region" aria-labelledby="cert-btn-8" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Professional Sport Management — اعتماد دولي في إدارة المنظمات والبرامج الرياضية.</p></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cert-cat reveal">
+      <h3 class="cert-cat-head"><span class="cert-cat-num">2</span><span class="cert-cat-dash" aria-hidden="true">—</span><span>الكاراتيه والتدريب الفني</span></h3>
+      <div class="cert-grid">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-9" id="cert-btn-9"><span class="acc-content"><span class="issuer">WUKF — الاتحاد العالمي للكاراتيه</span><span class="acc-title">حكم قاري أفرو-آسيوي — فئة A</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-9" role="region" aria-labelledby="cert-btn-9" aria-hidden="true">
           <div class="acc-panel-inner"><p>Continental Afro-Asia Referee A — أعلى فئات التحكيم القاري في الكاراتيه.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="ref">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-9" id="cert-btn-9"><span class="acc-content"><span class="issuer">تحكيم دولي — 2016</span><span class="acc-title">حكم دولي — كأس أوروبا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-9" role="region" aria-labelledby="cert-btn-9" aria-hidden="true">
-          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في كأس أوروبا للكاراتيه، رومانيا 2016.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="ref">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-10" id="cert-btn-10"><span class="acc-content"><span class="issuer">تحكيم دولي — 2022</span><span class="acc-title">حكم دولي — البطولة الأفرو-آسيوية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-10" id="cert-btn-10"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2024</span><span class="acc-title">دورة المدربين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-10" role="region" aria-labelledby="cert-btn-10" aria-hidden="true">
-          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في البطولة الأفرو-آسيوية للكاراتيه، الجزائر 2022.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-11" id="cert-btn-11"><span class="acc-content"><span class="issuer">شهادة تخصصية — يونيو 2026</span><span class="acc-title">إدارة الفعاليات الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-11" role="region" aria-labelledby="cert-btn-11" aria-hidden="true">
-          <div class="acc-panel-inner"><p>Sports Event Management — تخطيط وتنفيذ الفعاليات والبطولات الرياضية.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-12" id="cert-btn-12"><span class="acc-content"><span class="issuer">شهادة تخصصية — مايو 2026</span><span class="acc-title">التسويق الرياضي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-12" role="region" aria-labelledby="cert-btn-12" aria-hidden="true">
-          <div class="acc-panel-inner"><p>Sports Marketing — بناء العلامة الرياضية وتسويق الأندية والفعاليات.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-13" id="cert-btn-13"><span class="acc-content"><span class="issuer">معهد إعداد القادة — وزارة الرياضة</span><span class="acc-title">السياحة الرياضية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-13" role="region" aria-labelledby="cert-btn-13" aria-hidden="true">
-          <div class="acc-panel-inner"><p>برنامج السياحة الرياضية — أبريل 2026، ضمن برامج معهد إعداد القادة بوزارة الرياضة.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-14" id="cert-btn-14"><span class="acc-content"><span class="issuer">Google · 2021</span><span class="acc-title">أساسيات التسويق الرقمي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-14" role="region" aria-labelledby="cert-btn-14" aria-hidden="true">
-          <div class="acc-panel-inner"><p>Fundamentals of Digital Marketing من Google.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-15" id="cert-btn-15"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2024</span><span class="acc-title">دورة المدربين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-15" role="region" aria-labelledby="cert-btn-15" aria-hidden="true">
           <div class="acc-panel-inner"><p>دورة المدربين من الاتحاد المصري للكاراتيه — 2024.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-16" id="cert-btn-16"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">دورة علم التدريب</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-16" role="region" aria-labelledby="cert-btn-16" aria-hidden="true">
-          <div class="acc-panel-inner"><p>دورة علم التدريب من اللجنة الأولمبية الدولية IOC — 2020.</p></div>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-11" id="cert-btn-11"><span class="acc-content"><span class="issuer">تحكيم دولي — 2022</span><span class="acc-title">حكم دولي — البطولة الأفرو-آسيوية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-11" role="region" aria-labelledby="cert-btn-11" aria-hidden="true">
+          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في البطولة الأفرو-آسيوية للكاراتيه، الجزائر 2022.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-17" id="cert-btn-17"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2010</span><span class="acc-title">دورة المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-17" role="region" aria-labelledby="cert-btn-17" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-12" id="cert-btn-12"><span class="acc-content"><span class="issuer">تحكيم دولي — 2016</span><span class="acc-title">حكم دولي — كأس أوروبا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-12" role="region" aria-labelledby="cert-btn-12" aria-hidden="true">
+          <div class="acc-panel-inner"><p>مشاركة تحكيمية دولية في كأس أوروبا للكاراتيه، رومانيا 2016.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-13" id="cert-btn-13"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2010</span><span class="acc-title">دورة المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-13" role="region" aria-labelledby="cert-btn-13" aria-hidden="true">
           <div class="acc-panel-inner"><p>دورة المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2010.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-18" id="cert-btn-18"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2007</span><span class="acc-title">دورة المدربين المحليين — تقدير جيد جدا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-18" role="region" aria-labelledby="cert-btn-18" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-14" id="cert-btn-14"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2007</span><span class="acc-title">دورة المدربين المحليين — تقدير جيد جدا</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-14" role="region" aria-labelledby="cert-btn-14" aria-hidden="true">
           <div class="acc-panel-inner"><p>دورة المدربين المحليين بتقدير جيد جدا من الاتحاد المصري للكاراتيه — 2007.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-19" id="cert-btn-19"><span class="acc-content"><span class="issuer">الجمعية العربية للعلوم البيولوجية · 2005</span><span class="acc-title">دورة الإصابات الميدانية والطب الرياضي — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-19" role="region" aria-labelledby="cert-btn-19" aria-hidden="true">
-          <div class="acc-panel-inner"><p>دورة الإصابات الميدانية والطب الرياضي بتقدير ممتاز من الجمعية العربية للعلوم البيولوجية — 2005.</p></div>
-        </div>
-      </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-20" id="cert-btn-20"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2004</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-20" role="region" aria-labelledby="cert-btn-20" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-15" id="cert-btn-15"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2004</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-15" role="region" aria-labelledby="cert-btn-15" aria-hidden="true">
           <div class="acc-panel-inner"><p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2004.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-21" id="cert-btn-21"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2001</span><span class="acc-title">دورة صقل المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-21" role="region" aria-labelledby="cert-btn-21" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-16" id="cert-btn-16"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2001</span><span class="acc-title">دورة صقل المدربين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-16" role="region" aria-labelledby="cert-btn-16" aria-hidden="true">
           <div class="acc-panel-inner"><p>دورة صقل المدربين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2001.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-22" id="cert-btn-22"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2001</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-22" role="region" aria-labelledby="cert-btn-22" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-17" id="cert-btn-17"><span class="acc-content"><span class="issuer">مركز إعداد القادة · 2001</span><span class="acc-title">الدورة التدريبية لمدربي الكاراتيه</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-17" role="region" aria-labelledby="cert-btn-17" aria-hidden="true">
           <div class="acc-panel-inner"><p>الدورة التدريبية لمدربي الكاراتيه من مركز إعداد القادة — 2001.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-23" id="cert-btn-23"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2000</span><span class="acc-title">دورة المدربين المحليين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-23" role="region" aria-labelledby="cert-btn-23" aria-hidden="true">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-18" id="cert-btn-18"><span class="acc-content"><span class="issuer">الاتحاد المصري للكاراتيه · 2000</span><span class="acc-title">دورة المدربين المحليين — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-18" role="region" aria-labelledby="cert-btn-18" aria-hidden="true">
           <div class="acc-panel-inner"><p>دورة المدربين المحليين بتقدير ممتاز من الاتحاد المصري للكاراتيه — 2000.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="spec">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-24" id="cert-btn-24"><span class="acc-content"><span class="issuer">شهادات تخصصية — 2026</span><span class="acc-title">+7 شهادات في القيادة والتسويق والابتكار</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
-        <div class="acc-panel" id="cert-panel-24" role="region" aria-labelledby="cert-btn-24" aria-hidden="true">
-          <div class="acc-panel-inner"><p>أكثر من سبع شهادات تخصصية في القيادة الرياضية والتسويق والابتكار خلال عام 2026.</p></div>
+      </div>
+    </div>
+    <div class="cert-cat reveal">
+      <h3 class="cert-cat-head"><span class="cert-cat-num">3</span><span class="cert-cat-dash" aria-hidden="true">—</span><span>التدريب والأداء والطب الرياضي</span></h3>
+      <div class="cert-grid">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-19" id="cert-btn-19"><span class="acc-content"><span class="issuer">WADA — ADEL · 2026</span><span class="acc-title">برنامج تعليم مدربي الأداء العالي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-19" role="region" aria-labelledby="cert-btn-19" aria-hidden="true">
+          <div class="acc-panel-inner"><p>WADA ADEL High Performance Coaches Education Program — برنامج الوكالة العالمية لمكافحة المنشطات عبر منصة ADEL لتعليم مدربي الأداء العالي، أُنجز عام 2026.</p></div>
         </div>
       </article>
-      <article class="cert reveal acc-card" data-cat="mgmt">
-        <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-25" id="cert-btn-25"><span class="acc-content"><span class="issuer">وحدات تخصصية</span><span class="acc-title">النماذج اللغوية وبناء الهوية المهنية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-20" id="cert-btn-20"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">الطب الرياضي: فهم إصابات الرياضيين</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-20" role="region" aria-labelledby="cert-btn-20" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Medicine: Understanding Sports Injuries — أسس الوقاية والتعامل مع الإصابات الرياضية.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-21" id="cert-btn-21"><span class="acc-content"><span class="issuer">اللجنة الأولمبية الدولية — IOC · 2020</span><span class="acc-title">دورة علم التدريب</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-21" role="region" aria-labelledby="cert-btn-21" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة علم التدريب من اللجنة الأولمبية الدولية IOC — 2020.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-22" id="cert-btn-22"><span class="acc-content"><span class="issuer">الجمعية العربية للعلوم البيولوجية · 2005</span><span class="acc-title">دورة الإصابات الميدانية والطب الرياضي — تقدير ممتاز</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-22" role="region" aria-labelledby="cert-btn-22" aria-hidden="true">
+          <div class="acc-panel-inner"><p>دورة الإصابات الميدانية والطب الرياضي بتقدير ممتاز من الجمعية العربية للعلوم البيولوجية — 2005.</p></div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="cert-cat reveal">
+      <h3 class="cert-cat-head"><span class="cert-cat-num">4</span><span class="cert-cat-dash" aria-hidden="true">—</span><span>التسويق الرقمي وتحليل البيانات</span></h3>
+      <div class="cert-grid">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-23" id="cert-btn-23"><span class="acc-content"><span class="issuer">Google — Skillshop · 2026</span><span class="acc-title">Google Analytics Certification</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-23" role="region" aria-labelledby="cert-btn-23" aria-hidden="true">
+          <div class="acc-panel-inner"><p>شهادة Google Analytics Certification من Google Skillshop — صدرت في 12 ديسمبر 2026 وتنتهي في 12 ديسمبر 2027، واجتاز هيثم الاختبار بنسبة 98%.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-24" id="cert-btn-24"><span class="acc-content"><span class="issuer">شهادة تخصصية — مايو 2026</span><span class="acc-title">التسويق الرياضي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-24" role="region" aria-labelledby="cert-btn-24" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Sports Marketing — بناء العلامة الرياضية وتسويق الأندية والفعاليات.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-25" id="cert-btn-25"><span class="acc-content"><span class="issuer">Google · 2021</span><span class="acc-title">أساسيات التسويق الرقمي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-25" role="region" aria-labelledby="cert-btn-25" aria-hidden="true">
+          <div class="acc-panel-inner"><p>Fundamentals of Digital Marketing من Google.</p></div>
+        </div>
+      </article>
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-26" id="cert-btn-26"><span class="acc-content"><span class="issuer">وحدات تخصصية</span><span class="acc-title">النماذج اللغوية وبناء الهوية المهنية</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-26" role="region" aria-labelledby="cert-btn-26" aria-hidden="true">
           <div class="acc-panel-inner"><p>وحدات متخصصة في استخدام النماذج اللغوية الكبيرة (LLMs) وبناء الهوية المهنية الرقمية.</p></div>
         </div>
       </article>
+      </div>
     </div>
   </div>
 </section>
