@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
-<meta name="description" content="الملف المهني لهيثم محمد — قائد رياضي ومدرب كاراتيه، حزام أسود 5 دان، خبرة تتجاوز 20 عامًا في مصر والسعودية." />
+<meta name="description" content="الملف المهني لهيثم محمد — إداري الألعاب المختلفة بنادي رياض الخبراء، أشرف على 12 لعبة رياضية، خبرة تتجاوز 20 عامًا في مصر والسعودية." />
 <link rel="icon" href="data:," />
 <title>هيثم محمد — ملف مهني</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -78,6 +78,7 @@
     font-family:"Cairo",sans-serif;font-weight:700;font-size:clamp(1.15rem,3.4vw,1.5rem);
     color:var(--gold-soft);margin-top:10px;
   }
+  .hero .role-sub{font-family:"Cairo",sans-serif;font-weight:600;font-size:1.02rem;color:var(--on-navy-soft);margin-top:6px}
   .hero p.lead{color:var(--on-navy);font-size:1.08rem;margin:18px 0 0;max-width:56ch}
   .hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
   .hero-tags li{
@@ -126,7 +127,7 @@
   .fact-list .v a:hover{text-decoration:underline;text-underline-offset:3px}
 
   /* Achievements */
-  .ach-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .ach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
   .ach{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
   .ach .big{font-family:"Cairo",sans-serif;font-weight:900;font-size:2rem;color:var(--gold-soft);line-height:1.25;direction:ltr;unicode-bidi:isolate;text-align:end}
   .ach h3{font-size:1.08rem;font-weight:800;margin-top:6px}
@@ -295,6 +296,7 @@
   }
 
   @media (max-width:900px){
+    .ach-grid{grid-template-columns:1fr}
     .stats-grid{grid-template-columns:repeat(2,1fr)}
     .stat{border-top:1px solid rgba(255,255,255,.10)}
     .cert-grid{grid-template-columns:repeat(2,1fr)}
@@ -372,9 +374,9 @@
   <div class="wrap nav-in">
     <a class="nav-name" href="#top">هيثم <span>محمد</span></a>
     <div class="nav-links">
-      <a href="#about">نبذة</a>
       <a href="#experience">الخبرات</a>
       <a href="#achievements">الإنجازات</a>
+      <a href="#about">نبذة</a>
       <a href="#certs">الشهادات</a>
       <a href="#initiative">المبادرة</a>
       <a href="#contact">تواصل</a>
@@ -390,8 +392,9 @@
     <div class="hero-in">
       <div class="hero-rule" aria-hidden="true"></div>
       <h1>هيثم محمد</h1>
-      <p class="role">قائد رياضي ومدرب كاراتيه — حزام أسود 5 دان</p>
-      <p class="lead">قائد رياضي ومدرب كاراتيه بخبرة تتجاوز عشرين عامًا في مصر والسعودية. بنيت أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية، وأواصل تطويري المهني عبر شهادات دولية حديثة من FIFA وIOC وWADA تشمل الحوكمة وإعداد التقارير وإدارة الفعاليات الرياضية وتراخيص الأندية ومكافحة المنشطات. أشرف اليوم على 12 لعبة رياضية وأبني منظومات متكاملة تصنع الأبطال وترتقي بالأداء عبر أنظمة تقييم ومؤشرات واضحة وشراكات استراتيجية متوافقة مع رؤية السعودية 2030.</p>
+      <p class="role">إداري الألعاب المختلفة بنادي رياض الخبراء | أشرف على 12 لعبة رياضية</p>
+      <p class="role-sub">مدير فني كاراتيه — حزام أسود 5 دان وحكم دولي وقاري</p>
+      <p class="lead">أدير منظومة الألعاب المختلفة بنادي رياض الخبراء بالقصيم: التخطيط الفني والإداري لـ12 لعبة، وإدارة البطولات والوفود، وأنظمة تقييم الأداء ومؤشراته، وبناء الأكاديميات، بما يوافق مستهدفات رؤية السعودية 2030. وقبل ذلك قدت فريق كاراتيه نادي الأغر إلى 12 ميدالية والصعود إلى الدوري الممتاز، وبنيت أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية خلال خبرة تتجاوز عشرين عامًا في مصر والسعودية.</p>
       <ul class="hero-tags">
         <li>إدارة رياضية — IOC</li>
         <li>دبلوم إدارة منشآت رياضية — INSEP PRO</li>
@@ -411,50 +414,19 @@
 <div class="stats" role="region" aria-label="أرقام رئيسية">
   <div class="wrap">
     <div class="stats-grid">
+      <div class="stat"><div class="num"><span data-count="12">12</span></div><div class="lbl">لعبة أشرف عليها حاليًا</div></div>
       <div class="stat"><div class="num"><span data-count="20">20</span><em>+</em></div><div class="lbl">عامًا من الخبرة</div></div>
+      <div class="stat"><div class="num"><span data-count="12">12</span></div><div class="lbl">ميدالية وصعود للدوري الممتاز مع نادي الأغر</div></div>
+      <div class="stat"><div class="num"><span data-count="4">4</span><em>+</em></div><div class="lbl">أكاديميات كاراتيه بُنيت من الصفر</div></div>
       <div class="stat"><div class="num"><span data-count="5">5</span></div><div class="lbl">دان — حزام أسود كاراتيه</div></div>
-      <div class="stat"><div class="num"><span data-count="12">12</span></div><div class="lbl">لعبة تحت الإشراف حاليًا</div></div>
-      <div class="stat"><div class="num"><span data-count="12">12</span></div><div class="lbl">ميدالية مع نادي الأغر</div></div>
-      <div class="stat"><div class="num"><span data-count="81.8" data-dec="1">81.8</span><em>%</em></div><div class="lbl">تأهُّل لاعبات الكاراتيه للدوري الممتاز</div></div>
     </div>
   </div>
 </div>
 
 <main>
 
-<!-- ================= نبذة ================= -->
-<section id="about">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2>نبذة مهنية</h2>
-    </div>
-    <div class="about-grid">
-      <div class="card reveal">
-        <p>تدرّجت مسيرتي من بساط الكاراتيه إلى القيادة الفنية والإدارة الرياضية، متنقّلًا بين مصر والسعودية عبر أندية ومدارس، حتى أصبحت اليوم مسؤولًا عن منظومة ألعاب متعددة تضم <strong>12 لعبة</strong>.</p>
-        <p>أجمع بين الخبرة الفنية العميقة — <strong>حزام أسود 5 دان</strong> ومدير فني للكاراتيه وحكم دولي وقاري — والإدارة الاحترافية المعتمدة من <strong>اللجنة الأولمبية الدولية (IOC)</strong> والمعهد الوطني الفرنسي للرياضة <strong>(INSEP)</strong>.</p>
-        <p>إلى جانب مسيرتي الرياضية أمتلك خبرة إدارية إضافية في <strong>إدارة التسويق</strong> و<strong>الأمانة العامة</strong> اكتسبتها من العمل في القطاع التجاري والعمل النقابي المؤسسي في مصر.</p>
-        <p>سجّلي العملي يشمل <strong>بناء أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية</strong>، وقيادة فريق نادي الأغر إلى <strong>12 ميدالية والصعود إلى الدوري الممتاز</strong>، وتأهيل <strong>81.8%</strong> من لاعبات الكاراتيه إلى الدوري الممتاز.</p>
-        <p>أعمل حاليًا على بناء منظومة رياضية متكاملة متوافقة مع <strong>رؤية السعودية 2030</strong>: أكاديميات تصنع الأبطال، وأنظمة تقييم أداء، وتميّز تشغيلي، وشراكات استراتيجية ترفع النادي على مستوى المملكة. وأواصل تطويري المهني عبر شهادات دولية حديثة من FIFA وIOC وWADA تشمل الحوكمة وإعداد التقارير وإدارة الفعاليات الرياضية وتراخيص الأندية ومكافحة المنشطات.</p>
-      </div>
-      <div class="card reveal">
-        <h3>بطاقة سريعة</h3>
-        <ul class="fact-list">
-          <li><span class="k">المجال</span><span class="v">إدارة رياضية وكاراتيه</span></li>
-          <li><span class="k">الدرجة الفنية</span><span class="v">حزام أسود — 5 دان</span></li>
-          <li><span class="k">الخبرة</span><span class="v">+20 عامًا</span></li>
-          <li><span class="k">التحكيم</span><span class="v">دولي وقاري أفرو-آسيوي A</span></li>
-          <li><span class="k">التعليم</span><span class="v">بكالوريوس التربية الرياضية — قسم التدريب الرياضي تخصص كاراتيه — جامعة المنيا 1999 — 2003</span></li>
-          <li><span class="k">المقر</span><span class="v">رياض الخبراء، القصيم — السعودية</span></li>
-          <li><span class="k">الهاتف</span><span class="v"><a href="tel:+966530275092" dir="ltr">+966 53 027 5092</a></span></li>
-          <li><span class="k">البريد الإلكتروني</span><span class="v"><a href="mailto:haithamlocal@gmail.com" dir="ltr">haithamlocal@gmail.com</a></span></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= الخبرات المهنية ================= -->
-<section id="experience" style="padding-top:0">
+<section id="experience">
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>الخبرات المهنية</h2>
@@ -464,10 +436,16 @@
 
       <article class="job reveal">
         <div class="card acc-card">
-          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="true" aria-controls="job-panel-1" id="job-btn-1"><span class="acc-content"><span class="when">أبريل 2026 — الآن</span><span class="acc-title">إداري الألعاب المختلفة <span class="org">— نادي رياض الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="true" aria-controls="job-panel-1" id="job-btn-1"><span class="acc-content"><span class="when">8 أبريل 2026 — حتى الآن</span><span class="acc-title">إداري الألعاب المختلفة <span class="org">— نادي رياض الخبراء — مدينة رياض الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
           <div class="acc-panel is-open" id="job-panel-1" role="region" aria-labelledby="job-btn-1" aria-hidden="false">
             <div class="acc-panel-inner">
-              <p>الإشراف الكامل على 12 لعبة رياضية بالنادي في رياض الخبراء بمنطقة القصيم: التخطيط الفني والإداري، إدارة البطولات والوفود، أنظمة تقييم الأداء، وبناء الأكاديميات، بما يوافق مستهدفات رؤية السعودية 2030.</p>
+              <p>الإشراف الكامل على 12 لعبة رياضية بالنادي في مدينة رياض الخبراء بمنطقة القصيم، بما يوافق مستهدفات رؤية السعودية 2030.</p>
+              <ul>
+                <li>التخطيط الفني والإداري للألعاب الاثنتي عشرة ومتابعة تنفيذ خططها الموسمية.</li>
+                <li>إدارة البطولات والوفود والتنسيق مع الاتحادات والجهات الرسمية ومنصة اعتماد وبرامج دعم وزارة الرياضة.</li>
+                <li>تطبيق أنظمة تقييم الأداء ومؤشرات قياس واضحة للمدربين واللاعبين والفرق.</li>
+                <li>بناء الأكاديميات وتطويرها ورفع كفاءة العمليات التشغيلية والشراكات الاستراتيجية.</li>
+              </ul>
           <ul class="sports-chips" aria-label="الألعاب المشرف عليها">
             <li style="--i:0"><b>01</b> كاراتيه</li>
             <li style="--i:1"><b>02</b> جودو</li>
@@ -489,10 +467,13 @@
 
       <article class="job reveal">
         <div class="card acc-card">
-          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-2" id="job-btn-2"><span class="acc-content"><span class="when">قبل المنصب الحالي</span><span class="acc-title">مدير الألعاب المختلفة <span class="org">— نادي الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-2" id="job-btn-2"><span class="acc-content"><span class="when">1 أغسطس 2025 — 31 أكتوبر 2025</span><span class="acc-title">مدير الألعاب المختلفة <span class="org">— نادي الخبراء — مدينة الخبراء</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
           <div class="acc-panel" id="job-panel-2" role="region" aria-labelledby="job-btn-2" aria-hidden="true">
             <div class="acc-panel-inner">
-              <p>إدارة الألعاب المختلفة بالنادي، ومهام العمليات الرياضية والتنسيق مع الاتحادات والجهات الرسمية.</p>
+              <p>إدارة الألعاب المختلفة بنادي الخبراء في مدينة الخبراء، ومهام العمليات الرياضية والتنسيق مع الاتحادات والجهات الرسمية.</p>
+              <ul>
+                <li>أدخلت ألعاب السهام والمبارزة والمصارعة إلى ألعاب النادي في موسم 2025 - 2026.</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -500,10 +481,11 @@
 
       <article class="job reveal">
         <div class="card acc-card">
-          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-3" id="job-btn-3"><span class="acc-content"><span class="when">المنطقة الغربية — السعودية</span><span class="acc-title">مدير فني للكاراتيه <span class="org">— نادي الأغر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-3" id="job-btn-3"><span class="acc-content"><span class="when">يوليو 2024 — يونيو 2025</span><span class="acc-title">مدير فني للكاراتيه <span class="org">— نادي الأغر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
           <div class="acc-panel" id="job-panel-3" role="region" aria-labelledby="job-btn-3" aria-hidden="true">
             <div class="acc-panel-inner">
               <ul>
+            <li>المدير الفني للكاراتيه بنادي الأغر في المنطقة الغربية بالمملكة العربية السعودية.</li>
             <li>قيادة الفريق إلى <strong>12 ميدالية</strong> و<strong>الصعود إلى الدوري الممتاز</strong>.</li>
             <li>صفقات إعارة استراتيجية دون أي تكلفة مالية حقّقت بطولات على مستوى المناطق.</li>
             <li>مراكز متقدمة في نهائيات النخبة، وبناء قاعدة لاعبين من الأكاديمية إلى الفريق الأول.</li>
@@ -614,7 +596,7 @@
           <div class="acc-panel" id="job-panel-12" role="region" aria-labelledby="job-btn-12" aria-hidden="true">
             <div class="acc-panel-inner">
               <ul>
-            <li>المركز الثاني على مستوى الجمهورية كوميتيه بنين تحت 16 سنة مع منتخب مصر عام 2006.</li>
+            <li>حقق أحد لاعبي الفريق المركز الثاني على مستوى الجمهورية في الكوميتيه بنين تحت 16 سنة مع منتخب مصر عام 2006.</li>
           </ul>
             </div>
           </div>
@@ -623,10 +605,11 @@
 
       <article class="job reveal">
         <div class="card acc-card">
-          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-13" id="job-btn-13"><span class="acc-content"><span class="when">2003 — 2005</span><span class="acc-title">مدرب عام لفريق الكاراتيه <span class="org">— نادي الإنتاج الحربي بالقاهرة — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
+          <h3 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="job-panel-13" id="job-btn-13"><span class="acc-content"><span class="when">2005 — 2006 — بالتوازي</span><span class="acc-title">مدرب عام لفريق الكاراتيه <span class="org">— نادي الإنتاج الحربي بالقاهرة — مصر</span></span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h3>
           <div class="acc-panel" id="job-panel-13" role="region" aria-labelledby="job-btn-13" aria-hidden="true">
             <div class="acc-panel-inner">
               <ul>
+            <li>عملت بنادي الإنتاج الحربي بالقاهرة بالتوازي مع عملي بالمدرسة الرياضية العسكرية بالمنيا.</li>
             <li>المركز الثالث في الترتيب العام للكاتا الجماعي بنين عام 2006.</li>
           </ul>
             </div>
@@ -663,11 +646,6 @@
         <p>قيادة فريق الكاراتيه بنادي الأغر في المنطقة الغربية إلى 12 ميدالية والصعود إلى الدوري الممتاز.</p>
       </article>
       <article class="ach reveal">
-        <div class="big">81.8%</div>
-        <h3>تأهُّل لاعبات الكاراتيه للدوري الممتاز</h3>
-        <p>نسبة تأهُّل لاعبات الكاراتيه إلى الدوري الممتاز — من أعلى نسب التأهل، وثمرة بناء فني منهجي للفريق النسائي.</p>
-      </article>
-      <article class="ach reveal">
         <div class="big">2nd</div>
         <h3>المركز الثاني على مستوى المملكة</h3>
         <p>المركز الثاني في بطولة أندية إكسبو 2030 على مستوى المملكة — فريق السيدات.</p>
@@ -677,6 +655,39 @@
         <h3>أكاديميات بُنيت من الصفر</h3>
         <p>تأسيس أكاديميات كاراتيه من نقطة البداية في أكثر من أربعة أندية في مصر والسعودية، بأنظمة تدريب وتقييم متكاملة.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= نبذة ================= -->
+<section id="about" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>نبذة مهنية</h2>
+    </div>
+    <div class="about-grid">
+      <div class="card reveal">
+        <p>تدرّجت مسيرتي من بساط الكاراتيه إلى القيادة الفنية والإدارة الرياضية، متنقّلًا بين مصر والسعودية عبر أندية ومدارس، حتى أصبحت اليوم مسؤولًا عن منظومة ألعاب متعددة تضم <strong>12 لعبة</strong>.</p>
+        <p>أجمع بين الخبرة الفنية العميقة — <strong>حزام أسود 5 دان</strong> ومدير فني للكاراتيه وحكم دولي وقاري — والإدارة الاحترافية المعتمدة من <strong>اللجنة الأولمبية الدولية (IOC)</strong> والمعهد الوطني الفرنسي للرياضة <strong>(INSEP)</strong>.</p>
+        <p>إلى جانب مسيرتي الرياضية أمتلك خبرة إدارية إضافية في <strong>إدارة التسويق</strong> و<strong>الأمانة العامة</strong> اكتسبتها من العمل في القطاع التجاري والعمل النقابي المؤسسي في مصر.</p>
+        <p>سجّلي العملي يشمل <strong>بناء أكاديميات كاراتيه من الصفر في أكثر من أربعة أندية</strong>، وقيادة فريق نادي الأغر إلى <strong>12 ميدالية والصعود إلى الدوري الممتاز</strong>.</p>
+        <p>أعمل حاليًا على بناء منظومة رياضية متكاملة متوافقة مع <strong>رؤية السعودية 2030</strong>: أكاديميات تصنع الأبطال، وأنظمة تقييم أداء، وتميّز تشغيلي، وشراكات استراتيجية ترفع النادي على مستوى المملكة. وأواصل تطويري المهني عبر شهادات دولية حديثة من FIFA وIOC وWADA تشمل الحوكمة وإعداد التقارير وإدارة الفعاليات الرياضية وتراخيص الأندية ومكافحة المنشطات.</p>
+      </div>
+      <div class="card reveal">
+        <h3>بطاقة سريعة</h3>
+        <ul class="fact-list">
+          <li><span class="k">المنصب الحالي</span><span class="v">إداري الألعاب المختلفة — نادي رياض الخبراء (منذ 8 أبريل 2026)</span></li>
+          <li><span class="k">نطاق الإشراف</span><span class="v">12 لعبة رياضية</span></li>
+          <li><span class="k">الدرجة الفنية</span><span class="v">حزام أسود — 5 دان</span></li>
+          <li><span class="k">الخبرة</span><span class="v">+20 عامًا</span></li>
+          <li><span class="k">التحكيم</span><span class="v">دولي وقاري أفرو-آسيوي A</span></li>
+          <li><span class="k">التعليم</span><span class="v">بكالوريوس التربية الرياضية — قسم التدريب الرياضي تخصص كاراتيه — جامعة المنيا 1999 — 2003</span></li>
+          <li><span class="k">اللغات</span><span class="v">العربية — اللغة الأم | الإنجليزية — مستوى متوسط</span></li>
+          <li><span class="k">المقر</span><span class="v">رياض الخبراء، القصيم — السعودية</span></li>
+          <li><span class="k">الهاتف</span><span class="v"><a href="tel:+966530275092" dir="ltr">+966 53 027 5092</a></span></li>
+          <li><span class="k">البريد الإلكتروني</span><span class="v"><a href="mailto:haithamlocal@gmail.com" dir="ltr">haithamlocal@gmail.com</a></span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -691,6 +702,12 @@
     <div class="cert-cat reveal">
       <h3 class="cert-cat-head"><span class="cert-cat-num">1</span><span class="cert-cat-dash" aria-hidden="true">—</span><span>الإدارة الرياضية والحوكمة</span></h3>
       <div class="cert-grid">
+      <article class="cert reveal acc-card">
+        <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-28" id="cert-btn-28"><span class="acc-content"><span class="issuer">FIFA — الاتحاد الدولي لكرة القدم · 2026</span><span class="acc-title">التخطيط الاستراتيجي — FIFA Strategic Planning</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
+        <div class="acc-panel" id="cert-panel-28" role="region" aria-labelledby="cert-btn-28" aria-hidden="true">
+          <div class="acc-panel-inner"><p>FIFA Strategic Planning — برنامج الاتحاد الدولي لكرة القدم في التخطيط الاستراتيجي للمنظمات والأندية الرياضية، أُنجز عام 2026.</p></div>
+        </div>
+      </article>
       <article class="cert reveal acc-card">
         <h4 class="acc-heading"><button type="button" class="acc-toggle" aria-expanded="false" aria-controls="cert-panel-27" id="cert-btn-27"><span class="acc-content"><span class="issuer">HP LIFE · 2026</span><span class="acc-title">التخطيط الاستراتيجي في عصر الذكاء الاصطناعي</span></span><span class="acc-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></span></button></h4>
         <div class="acc-panel" id="cert-panel-27" role="region" aria-labelledby="cert-btn-27" aria-hidden="true">
@@ -901,14 +918,15 @@
 <section id="skills">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>المهارات والتعليم</h2>
+      <h2>المهارات والتعليم واللغات</h2>
     </div>
     <div class="skills-grid">
       <div class="card reveal">
-        <h3>مهارات إدارية وتشغيلية</h3>
+        <h3>المهارات الإدارية</h3>
         <ul>
-          <li>إدارة العمليات الرياضية والبطولات والوفود الرسمية</li>
-          <li>منصة اعتماد (أوامر الإركاب) وبرامج دعم النقاط الموحّدة بوزارة الرياضة</li>
+          <li>إدارة العمليات الرياضية</li>
+          <li>إدارة البطولات والوفود</li>
+          <li>منصة اعتماد وبرامج دعم وزارة الرياضة</li>
           <li>التقارير التنفيذية ومؤشرات الأداء الرئيسية KPIs</li>
           <li>تصميم المبادرات الاستراتيجية ومتابعة تنفيذها</li>
           <li>التفكير الاستراتيجي — منهجية الشطرنج مطبّقة على الإدارة</li>
@@ -927,10 +945,11 @@
     </div>
 
     <div class="card reveal" style="margin-top:18px">
-      <h3>التعليم</h3>
+      <h3>التعليم واللغات</h3>
       <ul class="fact-list">
         <li><span class="k">الدرجة العلمية</span><span class="v">بكالوريوس التربية الرياضية — قسم التدريب الرياضي — تخصص كاراتيه — جامعة المنيا — مصر — 1999 — 2003</span></li>
         <li><span class="k">المهنة التعليمية</span><span class="v">مدرّس تربية رياضية</span></li>
+        <li><span class="k">اللغات</span><span class="v">العربية — اللغة الأم | الإنجليزية — مستوى متوسط</span></li>
         <li><span class="k">برامج قيادية</span><span class="v">السياحة الرياضية — معهد إعداد القادة، وزارة الرياضة</span></li>
       </ul>
     </div>
